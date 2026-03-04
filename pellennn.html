@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Pallendrom</title>
+    </head>
+    <body>
+        <h1>Pallendrom</h1>
+        <script>
+  //increase any special character or spaces are given in this input that has to be removed          
+function palindrom(myString){
+var input =myString.replace(/[^A-Z0=9]/ig,"").
+toLowerCase();
+ //o check if the string is a palindrome or not we have to be reserved so we are reversing reverse it and split it and again join it
+var reversedInput = input.split('').reverse().
+join('');
+//check for palindrom
+if(input == reversedInput){
+    document.write("<div>" + myString +"is a palindrom<div>")
+}
+else{
+    document.write("<div>" + myString + "is not a palindrom<div>")
+}
+}
+//invoking function
+palindrom("race car")
+
+
+        </script>
+    </body>
+</html>
